@@ -1,0 +1,23 @@
+# Python / Backend
+backend/.venv/
+backend/__pycache__/
+backend/*.py[cod]
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+.env
+.env.*
+!.env.example
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
